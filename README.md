@@ -11,7 +11,7 @@
 
 - 🔭 I’m currently working on [Eisenhower APP](https://github.com/ezebellino/eisenhower-app)
 
-- 🌱 I’m currently learning **Django Framework**
+- 🌱 I’m currently learning **AWS**
 
 - 💬 Ask me about **Python**
 
