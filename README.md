@@ -9,7 +9,7 @@
   aportar frescura y seguir con mi filosofía de “aprender haciendo”.
 </p>
 
-- 🔭 I’m currently working on [Eisenhower APP](https://github.com/ezebellino/eisenhower-app)
+- 🔭 I’m currently working on [PampaDev](https://github.com/ezebellino/PampaDev-Front)
 
 - 🌱 I’m currently learning **AWS**
 
