@@ -1,142 +1,50 @@
-<h1 align="center">Hi 👋, I'm Ezequiel Bellino</h1>
-<h3 align="center">Backend Trainee with a full-stack mindset from Argentina</h3>
+# Ezequiel Bellino | Zeqe.DEV
 
-<p align="center">
-  ¡Hola! Soy <strong>Zeqe Bellino — Backend Trainee con enfoque full-stack</strong>. Tras graduarme del bootcamp de 4Geeks he construido proyectos propios
-  (sistema de turnos para peluquería canina, sistema de inventario, dashboard IoT) usando <em>Python + Flask/FastAPI/Django, React, PostgreSQL y Tailwind</em>. Disfruto convertir ideas en APIs limpias
-  y UIs dinámicas, mientras aprendo buenas prácticas de testing, CI/CD y arquitectura. Actualmente estoy construyendo mi primer E-commerce de una tienda deportiva.
-  Busco mi primera experiencia profesional remota para crecer,
-  aportar frescura y seguir con mi filosofía de “aprender haciendo”.
-</p>
+**Full Stack Developer · Python & React · IT infrastructure and cybersecurity**
 
-- 🔭 I’m currently working on [PampaDev](https://github.com/ezebellino/PampaDev-Front)
+[Portfolio](https://zeqebellino.com/) · [LinkedIn](https://www.linkedin.com/in/ezebellino/) · [Email](mailto:ezequielbellino@gmail.com)
 
-- 🌱 I’m currently learning **AWS**
+## About me
 
-- 💬 Ask me about **Python**
+I'm a Full Stack developer based in Argentina, with a backend focus and experience in technical maintenance and IT operations. I graduated from 4Geeks Academy and build practical applications that solve real business needs, from API design and databases to responsive interfaces and deployment.
 
-- 📫 How to reach me **ezequielbellino@gmail.com**
+I'm expanding my networking and cybersecurity knowledge to build more secure, reliable software. I'm open to junior developer opportunities and remote collaboration.
 
-- 📜 Certificaciones [Ver en LinkedIn](https://www.linkedin.com/in/ezebellino/details/certifications/)
+## Tech stack
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  🚀 <strong>Frontend / Full-Stack Developer</strong><br/>
-  🌐 <a href="https://zeqebellino.com/" target="_blank">zeqebellino.com</a> ·
-  <a href="https://linkedin.com/in/ezebellino" target="_blank">LinkedIn</a>
-</p>
+| Area | Technologies |
+| --- | --- |
+| Backend | Python, FastAPI, Flask, SQLAlchemy, REST APIs |
+| Frontend | React, JavaScript, TypeScript, Vite, Tailwind CSS, Bootstrap |
+| Databases | PostgreSQL, SQLite |
+| Tools & infrastructure | Git, GitHub, Linux, Windows, Railway, Proxmox |
+| Currently learning | Network defense, endpoint security, secure application development |
 
+## Selected projects
 
-<h3 align="left">Languages and Tools:</h3>
+| Project | Description |
+| --- | --- |
+| [GymApp](https://github.com/ezebellino/GymApp) | Gym management with member check-ins, payments and training workflows. |
+| [Eisenhower Task Manager](https://github.com/ezebellino/eisenhower-app) · [Live demo](https://eisenhowerapp.up.railway.app/) | Task management by urgency and importance, with a FastAPI backend and React frontend. |
+| [SchoolHub](https://github.com/ezebellino/SchoolHub) | Full Stack project developed during my training. |
+| [FreeStyleSport](https://github.com/ezebellino/FreeStyleSport) | Sports e-commerce project focused on backend logic and relational data. |
+| [Sports Booking API](https://github.com/ezebellino/sports-booking-api) | API for managing sports reservations. |
 
-<p align="left">
-  <!-- Frontend -->
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg"
-         alt="html5" width="40" height="40"/>
-  </a>
+## Education & training
 
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg"
-         alt="css3" width="40" height="40"/>
-  </a>
+**Cisco Networking Academy — 2026**
 
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg"
-         alt="bootstrap" width="40" height="40"/>
-  </a>
+- Network Devices and Initial Configuration (Dispositivos de Red y Configuración Inicial) — completed.
+- Network Defense (Defensa de la Red) — completed, final exam: **97%**.
+- Endpoint Security (Seguridad de Terminales) — in progress.
 
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg"
-         alt="tailwind" width="40" height="40"/>
-  </a>
+**4Geeks Academy** — Full Stack Development Bootcamp, graduated.
 
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg"
-         alt="javascript" width="40" height="40"/>
-  </a>
+## En español
 
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg"
-         alt="typescript" width="40" height="40"/>
-  </a>
+Soy desarrollador Full Stack con foco en backend y experiencia en mantenimiento técnico y sistemas. Me gusta transformar procesos reales en soluciones de software prácticas, trabajar con Python, FastAPI, React y PostgreSQL, y seguir aprendiendo sobre redes y ciberseguridad.
 
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg"
-         alt="react" width="40" height="40"/>
-  </a>
+Busco mi primera oportunidad profesional como desarrollador en un equipo remoto, donde pueda crecer y aportar mi experiencia técnica, capacidad de resolución de problemas y compromiso con el aprendizaje continuo.
 
-  <a href="https://vitejs.dev/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vite/vite-original.svg"
-         alt="vite" width="40" height="40"/>
-  </a>
-
-  <!-- Backend -->
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg"
-         alt="python" width="40" height="40"/>
-  </a>
-
-  <a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg"
-         alt="fastapi" width="40" height="40"/>
-  </a>
-
-  <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.worldvectorlogo.com/logos/django.svg"
-         alt="django" width="40" height="40"/>
-  </a>
-
-  <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons?i=flask"
-         height="40" alt="flask"/>
-  </a>
-
-  <!-- Databases -->
-  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg"
-         alt="postgresql" width="40" height="40"/>
-  </a>
-
-  <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg"
-         alt="sqlite" width="40" height="40"/>
-  </a>
-
-  <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg"
-         alt="pandas" width="40" height="40"/>
-  </a>
-
-  <!-- Tools -->
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg"
-         alt="git" width="40" height="40"/>
-  </a>
-
-  <a href="https://github.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg"
-         alt="github" width="40" height="40"/>
-  </a>
-
-  <a href="https://nodejs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg"
-         alt="nodejs" width="40" height="40"/>
-  </a>
-
-  <a href="https://postman.com" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg"
-         alt="postman" width="40" height="40"/>
-  </a>
-
-  <a href="https://jestjs.io" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg"
-         alt="jest" width="40" height="40"/>
-  </a>
-
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg"
-         alt="linux" width="40" height="40"/>
-  </a>
-</p>
-
+**Portfolio:** [zeqebellino.com](https://zeqebellino.com/)  
+**LinkedIn:** [Ezequiel Bellino](https://www.linkedin.com/in/ezebellino/)
